@@ -23,7 +23,7 @@ The key in setting up PantryPal's backend will be to ensure that what is built, 
 * React
 * React Native with Redux
 
-Using React to carry out frontend allows us for the advantage of having clean reusable components that will help PantryPal maintain a consistent and high degree of functionality throughout the application.
+Using React to carry out frontend allows us for the advantage of having clean reusable components that will help PantryPal maintain a consistent and high degree of functionality throughout the application. Combining React Native with Redux enables us to have a single source of truth within our app.
 
 ## Mobile Compatibility
 
