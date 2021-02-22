@@ -1,4 +1,4 @@
-###PantryPal
+### PantryPal
 
 Pantry Pal is an application that allows users to create their own virtual pantry containing the food items they have on hand at the time. Pantry Pal then cleverly recommends a curated list of recipes based on inventory, dietary preferences, and more.
 
