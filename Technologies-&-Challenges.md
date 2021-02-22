@@ -1,6 +1,6 @@
 # Technologies & Challenges
 
-## Architecture
+## Architecture/Overview
 
 PantryPal is built with the MERN stack consisting of:
 * MongoDB
