@@ -31,8 +31,9 @@
 
 ## Fri, Feb 26
  (Recipe Index, Show, My Recipes)
- * Styling 
- * Create My Recipes 
+ * Styling - index - Cole
+ * Styling - show - Tului
+ * Create My Recipes - component - Alex & Brynn
 
 ## Sat-Sun, Feb 27-28
  (Finish up)
