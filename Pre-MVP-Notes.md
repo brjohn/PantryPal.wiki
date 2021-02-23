@@ -1,4 +1,4 @@
-### PantryPal
+### Pre-MVP Notes
 
 * User creates account
   * Every user has a pantry
