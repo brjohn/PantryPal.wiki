@@ -27,5 +27,5 @@ Using React to carry out frontend allows us for the advantage of having clean re
 
 ## Mobile Compatibility
 
-As a bonus accomplishment the team would like to implement a version of PantryPal compatible across mobile devises. The strategy here would be to convert the existing web based CSS modals into a scaled split page version app that could e accessed comfortably through the UI of a smartphone.
+As a bonus accomplishment the team would like to implement a version of PantryPal compatible across mobile devices. The strategy here would be to convert the existing web based CSS modals into a scaled split page version app that could be accessed comfortably through the UI of a smartphone.
 
