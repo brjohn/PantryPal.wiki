@@ -14,5 +14,6 @@ Developers: Cole Wendling, Tului Gantulga, Alex Lang, Brynn Johnson
 * [Functionality & MVP](https://github.com/brjohn/PantryPal/wiki/Functionality-&-MVP)
 * [Technologies & Challenges](https://github.com/brjohn/PantryPal/wiki/Technologies-&-Challenges)
 * [Group Members and Work Breakdown](https://github.com/brjohn/PantryPal/wiki/Group-Members-and-Work-Breakdown)
+* [App Mockup Diagram](https://github.com/brjohn/PantryPal/wiki/App-Mockup-Diagram)
 
 
