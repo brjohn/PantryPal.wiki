@@ -10,10 +10,8 @@ Developers: Cole Wendling, Tului Gantulga, Alex Lang, Brynn Johnson
 
 ![](https://www.linkpicture.com/q/pantrypal-wiki-diagram.png)
 
-* [Live Site](https://pantrypal-mern.herokuapp.com/)
+* [Live Site](https://pantrypal-app.herokuapp.com/#/)
 * [Functionality & MVP](https://github.com/brjohn/PantryPal/wiki/Functionality-&-MVP)
 * [Technologies & Challenges](https://github.com/brjohn/PantryPal/wiki/Technologies-&-Challenges)
 * [Group Members and Work Breakdown](https://github.com/brjohn/PantryPal/wiki/Group-Members-and-Work-Breakdown)
 * [App Mockup Diagram](https://github.com/brjohn/PantryPal/wiki/App-Mockup-Diagram)
-
-
